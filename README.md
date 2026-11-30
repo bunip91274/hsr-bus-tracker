@@ -29,12 +29,12 @@ The existing transit apps make you hunt for a stop on a map every time. When you
 
 ## Features
 
-- 🧭 **Trip planner**: shows when to leave, which stop to walk to, which bus to take, how many stops to ride, and when you'll arrive
-- ⏱️ **Arrive-by mode**: "class at 9:00" lists the latest bus you can get away with
-- 🔴 **Live predictions**: delays shift every time on screen; cancelled trips and skipped stops are never suggested
-- 🚏 **Next buses board**: live departures at every stop within walking distance of your res
-- 🌗 **Light and dark mode**, and **installable** on your phone's home screen (PWA)
-- 🛟 **Keeps working when the live feed drops**: falls back to the timetable and says so
+- **Trip planner**: shows when to leave, which stop to walk to, which bus to take, how many stops to ride, and when you'll arrive
+- **Arrive-by mode**: "class at 9:00" lists the latest bus you can get away with
+- **Live predictions**: delays shift every time on screen; cancelled trips and skipped stops are never suggested
+- **Next buses board**: live departures at every stop within walking distance of your res
+- **Light and dark mode**, and **installable** on your phone's home screen (PWA)
+- **Keeps working when the live feed drops**: falls back to the timetable and says so
 
 ## How it works
 
