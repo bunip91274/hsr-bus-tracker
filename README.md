@@ -9,6 +9,9 @@
 Pick your residence and where you're going. Res Bus shows which stop to walk to, which bus to take,<br>
 when you'll arrive, and a **"leave by"** countdown, all adjusted with live data from Hamilton Street Railway (HSR).
 
+**[▶ Try it live: res-bus.onrender.com](https://res-bus.onrender.com)**<br>
+<sub>Free hosting: if nobody has used it recently, the first load takes about a minute to wake up.</sub>
+
 [![tests](https://github.com/bunip91274/hsr-bus-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/bunip91274/hsr-bus-tracker/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -141,7 +144,7 @@ tests/               pytest suite + fixture feeds
 - [ ] Search by address or place, not just stop name
 - [ ] Transfers (RAPTOR routing)
 - [ ] Service alerts (detours, stop closures)
-- [ ] Deploy publicly
+- [x] Deploy publicly ([res-bus.onrender.com](https://res-bus.onrender.com))
 
 ## Credits
 
